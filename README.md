@@ -1,77 +1,55 @@
 # Smart Study Planner
 
-A MERN Stack application for students to organise study sessions, view reminders and track daily progress.
+A MERN Stack web application that helps students organize their study schedules, manage study sessions, and track daily learning progress.
 
-## Requirements
-- Node.js 18+
-- MongoDB local installation or MongoDB Atlas account
-- VS Code and Postman
+## Technologies Used
 
-## Folder structure
-- `client/` - React + Vite frontend
-- `server/` - Express + MongoDB backend
-
-## Setup
-
-### 1. Backend
-```bash
-cd server
-npm install
-```
-Copy `.env.example` to `.env`, then set `MONGO_URI` and a long random `JWT_SECRET`.
-```bash
-npm run dev
-```
-Backend runs at `http://localhost:5000`.
-
-### 2. Frontend
-Open a second terminal:
-```bash
-cd client
-npm install
-```
-Copy `.env.example` to `.env`.
-```bash
-npm run dev
-```
-Open the local URL printed by Vite (normally `http://localhost:5173`).
-
-## API endpoints
-| Method | Endpoint | Purpose |
-|---|---|---|
-| POST | `/api/auth/register` | Register |
-| POST | `/api/auth/login` | Login |
-| GET | `/api/sessions` | List own sessions (JWT) |
-| POST | `/api/sessions` | Create session (JWT) |
-| GET | `/api/sessions/:id` | Read own session (JWT) |
-| PUT | `/api/sessions/:id` | Update own session (JWT) |
-| DELETE | `/api/sessions/:id` | Delete own session (JWT) |
-
-For protected endpoints, send `Authorization: Bearer YOUR_TOKEN`.
-
-## Environment variable names
-Server: `PORT`, `MONGO_URI`, `JWT_SECRET`, `CLIENT_URL`
-Client: `VITE_API_URL`
-Never commit `.env` files.
+- **Frontend:** React.js, HTML, CSS, JavaScript
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Authentication:** JWT and bcrypt
+- **API Testing:** Postman
 
 ## Features
-- Register, login and logout
-- Password hashing with bcrypt and JWT authentication
-- User-specific protected study session APIs
-- Create, view, edit and delete sessions
-- Mark sessions completed or pending
-- Today's dashboard, Due Now and Overdue labels
-- Daily completed-session and minutes summary
 
-## Sample AI prompts
-1. "Create a Mongoose schema for a study session with validation." Review: checked required fields and adjusted the date/time field format.
-2. "Help debug this Express JWT authentication middleware." Review: verified token handling and tested missing/invalid tokens.
-3. "Create a React dashboard that displays today's sessions and completed minutes." Review: checked date filtering and tested empty and populated dashboard states.
+- Student Registration and Login
+- Secure Password Encryption
+- Create, Edit and Delete Study Sessions
+- Set Study Dates and Reminder Times
+- Due Now, Overdue and Upcoming Reminders
+- Mark Sessions as Completed or Pending
+- View Today's Study Schedule
+- Track Daily Study Progress
+- Protected User Routes
 
-## Test login
-Register a new account from the application. No default credentials are included.
+## Project Structure
 
-## Notes
-- Reminders are displayed inside the app only; no email, SMS or push notification service is used.
-- Do not upload `node_modules` or `.env`.
-- If deployment cannot be completed, record a short demo of the app running locally.
+- `client/` – React frontend
+- `server/` – Node.js and Express backend
+
+## How to Run the Project
+
+### Backend
+
+1. Open the server folder.
+2. Run `npm install`.
+3. Configure the `.env` file.
+4. Run `npm run dev`.
+
+### Frontend
+
+1. Open the client folder.
+2. Run `npm install`.
+3. Run `npm run dev`.
+
+## Local Environment Configuration
+
+Configure MongoDB connection, JWT secret, and application port in the server `.env` file.
+
+Never upload `.env` files or `node_modules` to GitHub.
+
+## Author
+
+Vijayalakshmi N.
+
+MSc Computer Science
